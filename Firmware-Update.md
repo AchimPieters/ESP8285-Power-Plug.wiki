@@ -21,4 +21,6 @@ Open the HomeKit App. tap on the gear icon the right bottom of the screen. Then 
 
 <img src="https://raw.githubusercontent.com/AchimPieters/ESP8285-Power-Plug/master/images/IMG_1664.PNG" width="300"/>
 <img src="https://raw.githubusercontent.com/AchimPieters/ESP8285-Power-Plug/master/images/IMG_1665.PNG" width="300"/>
-<img src="https://raw.githubusercontent.com/AchimPieters/ESP8285-Power-Plug/master/images/IMG_6B28D648D057-1.jpeg" width="300"/>
+<img src="https://raw.githubusercontent.com/AchimPieters/ESP8285-Power-Plug/master/images/IMG_6B28D648D057-1.jpeg" width="300"/><br><br>
+
+Having trouble go to the [Troubleshooting page](https://github.com/AchimPieters/ESP8285-Power-Plug/wiki/Troubleshooting).
