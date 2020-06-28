@@ -1,0 +1,1 @@
+Every effort has been made to ensure that the information in this manual is accurate. **Studio**Pieters® is not responsible for printing or clerical errors.
